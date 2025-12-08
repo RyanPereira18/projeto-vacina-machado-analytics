@@ -21,3 +21,41 @@ vacina-machado-analytics/
 ├── analise_dados/          # Scripts Python e Notebooks
 ├── app_mobile/             # Código fonte do App Flutter
 └── WIKI.md                 # Documentação detalhada
+
+🚀 Como Instalar e Executar
+Pré-requisitos
+Python 3.x
+
+Flutter SDK
+
+Passo 1: Gerar a Inteligência (Python)
+Navegue até a pasta analise_dados.
+
+Execute o script/notebook para gerar o arquivo JSON atualizado.
+
+O arquivo dados_prioridade.json será criado. Mova-o para app_mobile/assets/.
+
+Passo 2: Executar o App (Flutter)
+Abra o terminal na pasta app_mobile.
+
+Instale as dependências:
+
+Bash
+
+flutter pub get
+Execute o aplicativo:
+
+Bash
+
+flutter run
+👥 Créditos da Equipe
+Trabalho desenvolvido pelos discentes:
+
+[https://github.com/RyanPereira18]
+
+[https://github.com/sabrina702]
+
+[Camilo León]
+
+📚 Documentação Completa
+Para detalhes sobre a heurística, origem dos dados e técnicas de Data Science aplicadas, consulte a nossa Wiki do Projeto.
