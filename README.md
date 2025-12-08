@@ -1,16 +1,23 @@
-# vacina_machado_app
+# 💉 Vacina Machado Analytics
 
-A new Flutter project.
+> **Projeto Integrado:** Ciência de Dados & Desenvolvimento Mobile
+> **Instituição:** IFSULDEMINAS - Campus Machado
 
-## Getting Started
+Aplicativo de inteligência de dados para priorização estratégica de campanhas de vacinação, focado na realidade municipal.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🎯 Objetivo
+Auxiliar gestores de saúde a identificar quais regiões da cidade necessitam de intervenção imediata. O sistema cruza dados de cobertura vacinal, densidade demográfica e incidência de doenças para gerar um **Ranking de Prioridade** automático.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Estrutura de Uso
+O projeto é Fullstack híbrido, dividido em dois módulos:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1.  **Módulo de Análise (Python):** Responsável por gerar os dados, processar a estatística e calcular o Score de Risco.
+2.  **Módulo Mobile (Flutter):** Interface para o usuário final visualizar os gráficos e diagnósticos.
+
+```bash
+vacina-machado-analytics/
+├── analise_dados/          # Scripts Python e Notebooks
+├── app_mobile/             # Código fonte do App Flutter
+└── WIKI.md                 # Documentação detalhada
